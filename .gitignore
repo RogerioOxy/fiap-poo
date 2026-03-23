@@ -1,0 +1,15 @@
+# Ignorar arquivos compilados do Java
+*.class
+
+# Ignorar pastas geradas
+.vscode/
+.idea/
+*.iml
+.metadata/
+.settings/
+.classpath
+.project
+
+# Ignorar pastas de build e locais
+bin/
+target/
